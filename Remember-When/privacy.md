@@ -27,5 +27,5 @@ The app does not collect personal information from anyone, including children.
 Changes:
 If this policy changes, the updated version will be posted at this address with a new date.
 
-Contact:
-Questions: BomCo.Comms@gmail.com
+Questions:
+BomCo.Comms@gmail.com
